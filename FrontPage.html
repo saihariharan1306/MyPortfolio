@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A. Sai Hariharan | Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#003135;color:#E64833;
+ font-family:Inter,sans-serif;
+}
+:root{--accent:#FBE9D0;--muted:#969ba8}
+nav{
+ display:flex;justify-content:space-between;align-items:center;
+ padding:24px 8%;position:sticky;top:0;
+ background:#000000;backdrop-filter:blur(15px);z-index:10;
+}
+.logo{font-size:21px;font-weight:800}
+.logo span{color:var(--accent)}
+nav a{color:#bbb;text-decoration:none;margin-left:25px;font-size:13px}
+nav a:hover{color:var(--accent)}
+section{padding:100px 10%;scroll-margin-top:65px}
+.hero{min-height:85vh;display:flex;align-items:center}
+.tag{color:var(--accent);font-size:13px;letter-spacing:2px}
+h1{font-size:clamp(45px,8vw,85px);line-height:1.08;margin:22px 0}
+h1 span{color:var(--accent)}
+.hero p{color:var(--muted);line-height:1.8;max-width:550px}
+.btn{
+ display:inline-block;margin-top:30px;padding:14px 23px;
+ background:var(--accent);color:#874F41;text-decoration:none;
+ border-radius:7px;font-weight:700;font-size:13px
+}
+.btn.secondary{background:transparent;color:white;border:1px solid #444;margin-left:10px}
+.heading{font-size:36px;margin-bottom:35px}
+.heading span{color:var(--accent)}
+.about,.contact{background:#024950}
+.about p,.description{color:var(--muted);line-height:1.9;max-width:800px}
+.skills,.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.card{
+ background:#181515;border:1px solid #252a36;
+ border-radius:12px;padding:25px;transition:.3s
+}
+.card:hover{border-color:var(--accent);transform:translateY(-5px)}
+.card h3{margin-bottom:13px;color:var(--accent)}
+.card p{color:var(--muted);font-size:13px;line-height:1.8}
+.project-link{display:inline-block;margin-top:18px;color:var(--accent);text-decoration:none;font-size:13px}
+.tags{color:#AFDDE5;font-size:12px;margin-top:15px}
+.contact a{color:var(--accent);text-decoration:none}
+footer{text-align:center;padding:30px;color:#777;font-size:12px}
+@media(max-width:650px){
+ nav{padding:18px 5%}
+ nav a{margin-left:10px;font-size:11px}
+ section{padding:75px 7%}
+ .heading{font-size:29px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+ <div class="logo">A.Sai Hariharan<span></span></div>
+ <div>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+ </div>
+</nav>
+
+<section class="hero" id="home">
+ <div>
+  <div class="tag">HELLO,I'M</div>
+  <h1>A.SAI<br><span>HARIHARAN</span></h1>
+  <p>
+   Computer Science Engineering Student | Developer | Creative Thinker.
+   I enjoy building digital experiences, exploring technology
+   and turning creative ideas into reality.
+  </p>
+  <a href="#projects" class="btn">Explore My Work ↗</a>
+  <a href="#contact" class="btn secondary">Contact Me</a>
+ </div>
+</section>
+
+<section class="about" id="about">
+ <h2 class="heading">About <span>Me</span></h2>
+ <p>
+  I'm A. Sai Hariharan, a first-year B.Tech Computer Science
+  Engineering student at SRM Institute of Science and Technology.
+  I'm passionate about programming, web development, UI/UX,
+  artificial intelligence and creative design.
+  <br><br>
+  I believe in learning by building. From developing software
+  projects to exploring creative media, I'm always looking
+  for opportunities to improve my skills and create something useful.
+ </p>
+</section>
+
+<section id="skills">
+ <h2 class="heading">My <span>Skills.</span></h2>
+ <div class="skills">
+  <div class="card">
+   <h3>Programming</h3>
+   <p>Python · C · JavaScript</p>
+  </div>
+  <div class="card">
+   <h3>Web Development</h3>
+   <p>HTML · CSS · JavaScript · React · Node.js</p>
+  </div>
+  <div class="card">
+   <h3>Creative Design</h3>
+   <p>Video Editing · Graphic Design · UI/UX · AI Image Editing</p>
+  </div>
+  <div class="card">
+   <h3>Tools & Technology</h3>
+   <p>Git · GitHub · VS Code · Figma</p>
+  </div>
+ </div>
+</section>
+
+<section id="projects">
+ <h2 class="heading">Featured <span>Projects.</span></h2>
+ <div class="projects">
+  <div class="card">
+   <h3>Clean Kadal</h3>
+   <p>A computer-vision prototype exploring camera-based detection of floating objects using Python and OpenCV.</p>
+   <div class="tags">PYTHON · OPENCV · AI</div>
+   <a href="https://bespoke-duckanoo-400991.netlify.app" class="project-link">Project Link ↗</a>
+  </div>
+  <div class="card">
+   <h3>Bibliovault</h3>
+   <p>A digital library management project focused on organising books and handling file-based records.</p>
+   <div class="tags">PYTHON · FILE HANDLING</div>
+   <a href="https://6b0afba40634dcd4c0f9d041--radiant-faun-c0ffc6.netlify.app/" class="project-link">Project Link ↗</a>
+  </div>
+  <div class="card">
+   <h3>DJ Soundboard</h3>
+   <p>An interactive desktop soundboard with audio controls and a custom graphical interface.</p>
+   <div class="tags">PYTHON · TKINTER · AUDIO</div>
+   <a href="https://preeminent-biscochitos-8e47ae.netlify.app" class="project-link">Project Link ↗</a>
+  </div>
+ </div>
+</section>
+
+<section class="about">
+ <h2 class="heading">Beyond <span>Coding.</span></h2>
+ <div class="skills">
+  <div class="card"><h3>Dance</h3><p>Exploring performance, choreography and creative expression.</p></div>
+  <div class="card"><h3>Content Creation</h3><p>Interested in video production, editing and digital storytelling.</p></div>
+  <div class="card"><h3>Innovation</h3><p>Exploring hackathons, teamwork and technology-driven ideas.</p></div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <h2 class="heading">Let's <span>Connect.</span></h2>
+ <p class="description">
+  Have an interesting idea or collaboration in mind?
+  Let's connect and build something meaningful.
+ </p>
+ <p style="margin-top:25px">
+  GitHub: <a href="https://github.com/saihariharan1306" target="_blank">GitHub.com</a><br><br>
+  LinkedIn: <a href="https://www.linkedin.com/feed/" target="_blank">LinkedIn.com</a><br><br>
+  Email: <a href="mailto:saihariharan1306@gmail.com" target="_blank">Gmail.com</a><br><br>
+ </p>
+</section>
+
+<footer>
+ © 2026 A. Sai Hariharan. Designed & Built with passion.
+</footer>
+
+</body>
+</html>
